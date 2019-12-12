@@ -1,1 +1,1 @@
-Welcome to the MyBlog wiki!
+微寒的技术博客，学习心得。
